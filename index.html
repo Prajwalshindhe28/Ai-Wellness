@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aura - Modern Wellness Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://rsms.me/inter/inter.css');
+      
+      :root { /* Dark theme by default */
+        --background: #111827; /* bg-gray-900 */
+        --foreground: #F9FAFB; /* bg-gray-50 */
+        --card: #1F2937; /* bg-gray-800 */
+        --card-foreground: #F9FAFB;
+        --popover: #111827;
+        --popover-foreground: #F9FAFB;
+        --primary: #8B5CF6; /* violet-500 */
+        --primary-foreground: #F9FAFB;
+        --secondary: #374151; /* bg-gray-700 */
+        --secondary-foreground: #F9FAFB;
+        --muted: #4B5563; /* bg-gray-600 */
+        --muted-foreground: #D1D5DB; /* bg-gray-300 */
+        --accent: #374151;
+        --accent-foreground: #F9FAFB;
+        --destructive: #EF4444; /* red-500 */
+        --destructive-foreground: #F9FAFB;
+        --border: #374151;
+        --input: #374151;
+        --ring: #8B5CF6;
+        --radius: 0.75rem;
+      }
+
+      html.light { /* Light theme variables */
+        --background: #F9FAFB; /* gray-50 */
+        --foreground: #111827; /* gray-900 */
+        --card: #FFFFFF; /* white */
+        --card-foreground: #111827;
+        --popover: #FFFFFF;
+        --popover-foreground: #111827;
+        --primary: #7C3AED; /* violet-600 */
+        --primary-foreground: #F9FAFB;
+        --secondary: #F3F4F6; /* gray-100 */
+        --secondary-foreground: #1F2937; /* gray-800 */
+        --muted: #E5E7EB; /* gray-200 */
+        --muted-foreground: #4B5563; /* gray-600 */
+        --accent: #F3F4F6;
+        --accent-foreground: #111827;
+        --border: #E5E7EB; /* gray-200 */
+        --input: #E5E7EB;
+        --ring: #7C3AED;
+      }
+      
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--background);
+        color: var(--foreground);
+        overscroll-behavior: none;
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      .glass-card {
+        background: rgba(31, 41, 55, 0.6); /* Dark mode glass */
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+        border: 1px solid var(--border);
+        transition: border-color 0.3s ease-in-out;
+      }
+      
+      .glass-card:hover {
+        border-color: var(--primary);
+      }
+
+      html.light .glass-card {
+        background: rgba(255, 255, 255, 0.7); /* Light mode glass */
+        box-shadow: 0 2px 10px -2px rgb(0 0 0 / 0.05);
+      }
+      
+      .animate-fadeIn {
+        animation: fadeIn 0.5s ease-in-out;
+      }
+      @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--background);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--muted);
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--secondary);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.21.0",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "recharts": "https://aistudiocdn.com/recharts@^3.2.1",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.544.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

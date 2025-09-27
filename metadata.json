@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Aura - AI Wellness Assistant",
+  "description": "An AI-powered wellness assistant designed for healthcare professionals to monitor stress, prevent burnout, and access instant support and micro-interventions. Features include stress tracking, burnout prediction, guided exercises, and a supportive AI chatbot.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
